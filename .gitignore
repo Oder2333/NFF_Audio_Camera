@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+
+# Local datasets and licensed audio
+data/*
+!data/README.md
+*.wav
+*.mp3
+*.flac
+
+# Generated outputs
+outputs/*
+!outputs/README.md
+
+# Model binaries and feature caches
+*.joblib
+*.pkl
+*.pickle
+
+# Notebook and OS noise
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
